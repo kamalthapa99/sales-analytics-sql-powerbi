@@ -45,7 +45,7 @@ This project analyses the sales activity of a multi-channel retailer selling thr
 | **Period** | Jan 2018 – Dec 2024 (84 months) |
 | **Customers** | 1,500 |
 | **Products** | 200 across 6 categories |
-| **Total revenue** | ≈ $70M · Profit margin ≈ 35.6% |
+| **Total revenue** | $70.6M · Profit $25.1M · Margin 35.6% |
 
 ## ❓ Business Questions
 
@@ -276,7 +276,7 @@ CREATE DATABASE sales_analysis;
 
 <div align="center">
 
-**Komal Thapa** · [GitHub](https://github.com/kamalthapa99)
+**Komal** · [GitHub](https://github.com/kamalthapa99)
 
 ⭐ If you found this project useful, consider giving it a star.
 
