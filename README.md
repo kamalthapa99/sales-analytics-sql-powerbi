@@ -35,6 +35,9 @@ sql/
   analysis_postgres.sql             data-quality checks (3.x) and exploratory analysis (4.x)
   03_advanced_analysis_postgres.sql advanced analysis with window functions (5.1–5.12)
   basic_to_advance_sql_practice.sql practice queries
+powerbi/
+  sales-report.pbix                 Power BI report
+  screenshots/                      report page screenshots
 ```
 
 ## How to run
@@ -71,6 +74,14 @@ Two pages built on the same star schema with DAX measures (Revenue, Gross Profit
 
 - **Executive Overview:** KPI cards, sales and gross profit by month, revenue by channel and by region.
 - **Region details:** drill-through page with top channel, orders, customers, average discount, revenue by channel and by city.
+
+The report file is [`powerbi/sales-report.pbix`](powerbi/sales-report.pbix) (open it with Power BI Desktop).
+
+### Executive Overview
+![Executive Overview](powerbi/screenshots/executive-overview.png)
+
+### Region details
+![Region details](powerbi/screenshots/region-details.png)
 
 ## Tools
 
