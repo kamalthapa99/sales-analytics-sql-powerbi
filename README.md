@@ -191,15 +191,27 @@ flowchart LR
 
 ## 📈 Power BI Dashboard
 
-The report contains two pages with slicers for **Year, Category, Country, Channel and Order Priority**.
+The report has an overview page and a three-page region drill-through, with slicers for **Year, Category, Country, Channel and Priority**.
 
-**1. Executive Overview:** KPI cards (Revenue, Gross Profit, Profit Margin %, YoY growth), monthly sales and gross profit trend, revenue by channel and by region.
+### 1. Sales Performance Overview
+KPI cards (Revenue and Gross Profit with change vs prior year, Profit Margin, Total Orders), monthly revenue and gross profit trend, revenue by channel and by region.
 
-**2. Region details:** drill-through page per region and year, with top channel, total orders, customers, average discount, revenue by channel and by city.
+<p align="center"><img src="powerbi/screenshots/executive-overview.png" alt="Sales Performance Overview" width="850"></p>
 
-<p align="center">
-  <img src="powerbi/screenshots/region-details.png" alt="Region details page" width="850">
-</p>
+### 2. Region drill-through
+Right-click a region on the overview to open its detail pages, with arrow buttons to move between them.
+
+**Channels and cities:** top channel, orders, customers, average discount, revenue split by channel and by city.
+
+<p align="center"><img src="powerbi/screenshots/region-channels-cities.png" alt="Region detail: channels and cities" width="850"></p>
+
+**Customers and employees:** customers and revenue by loyalty tier, gross profit by employee.
+
+<p align="center"><img src="powerbi/screenshots/region-customers-employees.png" alt="Region detail: customers and employees" width="850"></p>
+
+**Top products:** region revenue, margin, growth and average order value, plus the top 10 products by revenue and gross profit.
+
+<p align="center"><img src="powerbi/screenshots/region-top-products.png" alt="Region detail: top products" width="850"></p>
 
 **DAX measures include:** Revenue, Gross Profit, Profit Margin %, Revenue PY, Gross Profit PY, Revenue YoY %, MoM Growth %, Previous Month Revenue, Average Order Value, Average Selling Price, Average Discount, Revenue per Customer, Target Revenue, Target Achievement %, Top Channel, Total Orders, Total Customers.
 
